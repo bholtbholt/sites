@@ -5,7 +5,7 @@ section: Samples
 order: 4
 question: How do I find the key of a sample for my EP-133?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-10-19
+updated: 2026-12-28
 ---
 
 Every sample you open shows its key in the label above the waveform, alongside its size in
@@ -53,6 +53,6 @@ them — one wrong root moves every zone around it.
 
 ## Related
 
-- [Build a multi-sample on the EP-1320 and EP-40](/docs/build-multi-samples)
+- [Build a multi-sample on the EP-40](/docs/build-multi-samples)
 - [Edit trim, pitch, pan, and every other pad setting](/docs/edit-pad-settings)
 - [Play your EP from a keyboard with chords and an arpeggiator](/docs/midi-keyboard-and-chords)

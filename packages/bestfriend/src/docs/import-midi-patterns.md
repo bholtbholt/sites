@@ -5,7 +5,7 @@ section: Playing
 order: 6
 question: How do I import a MIDI file into the EP-133?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+updated: 2026-12-28
 ---
 
 The EP cannot open a MIDI file. Best Friend can: import a `.mid`, point its tracks at pads, and play
@@ -31,6 +31,9 @@ name to rename it.
 A drum track lists one lane per note. Tap a lane's pad, then press a pad on your EP to assign it. A
 lane's notes take the colour of the pad they will play. Set the channel with the stepper on the
 track's row.
+
+The EP-1320 only sends a pad press when the pad has a MIDI channel and note, so
+[set up the hardware pads](/docs/set-up-the-ep-1320) before assigning lanes.
 
 ### Keys
 

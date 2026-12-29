@@ -28,8 +28,8 @@ const cableAnswer = (full: string) =>
 const backupAnswer = (full: string) =>
 	`Yes. Best Friend can take a Bank Snapshot of a single bank, back up the project you are working on, or back up the entire system on your ${full}. Every backup is named and dated, and any of them can be loaded back in one tap. You can preview a backup's audio before restoring it, pull a single project back out of a full system backup, and on Apple devices iCloud keeps everything in sync across your iPhone, iPad, and Mac.`;
 
-const bounceAnswer = (full: string) =>
-	`Yes. Best Friend bounces multi-track audio stems of a Scene or an entire Song directly off your ${full}. Every one of the 48 pads is isolated using the real samples and pad data rather than AI separation, with fader automation included. Export all 48 individually, as group mixdowns, or as a stereo mixdown, plus the MIDI data, then open them in your DAW.`;
+const bounceAnswer = (full: string, source = 'a Scene or an entire Song') =>
+	`Yes. Best Friend bounces multi-track audio stems of ${source} directly off your ${full}. Every one of the 48 pads is isolated using the real samples and pad data rather than AI separation, with fader automation included. Export all 48 individually, as group mixdowns, or as a stereo mixdown, plus the MIDI data, then open them in your DAW. To keep effects, Automatic Capture records the mix, each group, and every pad in real time.`;
 
 const osAnswer = (full: string) =>
 	`Best Friend requires iOS ${site.minOs}, iPadOS ${site.minOs}, or macOS ${site.minOs} or later, or Android ${site.minAndroid} or later. A Mac needs Apple silicon (M1 or later). Your ${full} itself needs no update — the app talks to it over USB.`;
@@ -48,7 +48,7 @@ export const devices: readonly Device[] = [
 		highlights: [
 			{
 				title: 'Bounce real EP-133 stems',
-				body: 'Export multi-track audio stems of a Scene or Song straight off the EP-133. All 48 pads come out isolated from the real samples and pad data — not AI separation — with fader automation included. Take them as individual stems, group mixdowns, or a stereo mixdown, along with the MIDI, and open the lot in your DAW.',
+				body: 'Export multi-track audio stems of a Scene or Song straight off the EP-133. All 48 pads come out isolated from the real samples and pad data — not AI separation — with fader automation included. Take them as individual stems, group mixdowns, or a stereo mixdown, along with the MIDI, and open the lot in your DAW. Or turn on Automatic Capture to record the mix, each group, and every pad in real time, effects included.',
 			},
 			{
 				title: 'See and edit a whole EP-133 Scene',
@@ -103,7 +103,7 @@ export const devices: readonly Device[] = [
 			},
 			{
 				q: 'Can I build multi-samples on the EP-133?',
-				a: 'Multi-sample building and editing is available on the EP-40 and EP-1320. On the EP-133, Best Friend covers pad editing, the whole-bank view, the full sample editor, stems, and backups.',
+				a: 'No. User-created multi-samples are supported on the EP-40 only. On the EP-133, Best Friend covers pad editing, the whole-bank view, the full sample editor, stems, and backups.',
 			},
 			{ q: 'What do I need to run Best Friend?', a: osAnswer('EP-133 K.O. II') },
 		],
@@ -129,7 +129,7 @@ export const devices: readonly Device[] = [
 			},
 			{
 				title: 'Bounce real EP-40 stems',
-				body: 'Export multi-track audio stems of a Scene or Song straight off the EP-40. All 48 pads come out isolated from the real samples and pad data — not AI separation — with fader automation included. Take individual stems, group mixdowns, a stereo mixdown, and the MIDI, then mix it in your DAW.',
+				body: 'Export multi-track audio stems of a Scene or Song straight off the EP-40. All 48 pads come out isolated from the real samples and pad data — not AI separation — with fader automation included. Take individual stems, group mixdowns, a stereo mixdown, and the MIDI, then mix it in your DAW. Or turn on Automatic Capture to record the mix, each group, and every pad in real time, Supertones and effects included.',
 			},
 			{
 				title: 'See and edit a whole EP-40 Scene',
@@ -185,21 +185,21 @@ export const devices: readonly Device[] = [
 		full: 'EP-1320 Medieval',
 		productUrl: 'https://teenage.engineering/products/ep-1320',
 		description:
-			'Best Friend is the unrivalled companion app for the Teenage Engineering EP-1320 Medieval. Build multi-samples, edit every pad setting, split stems, and back up your projects from iPhone, iPad, Mac, or Android.',
+			'Best Friend is the unrivalled companion app for the Teenage Engineering EP-1320 Medieval. Edit your Scenes and every pad setting, bounce real stems, process samples, and back up your projects from iPhone, iPad, Mac, or Android.',
 		intro:
-			'The EP-1320 Medieval ships with a library worth rearranging. Best Friend lets you build your own multi-samples for it, edit any sample properly before it lands on a pad, and snapshot a bank you want back later.',
+			"The EP-1320 Medieval ships with a library worth rearranging. Best Friend lays it out in the hardware's own groups, edits your own samples properly before they land on a pad, and snapshots a bank you want back later.",
 		highlights: [
 			{
-				title: 'Build and edit multi-samples',
-				body: 'Layer samples into one playable instrument on the EP-1320. Set the length, crop and loop each layer, preview it, then save the whole thing as a single waveform — and edit a single layer later without starting over.',
+				title: 'The whole Medieval library, laid out',
+				body: "Samples follow the EP-1320's own groups: Perx, Phrasi, Instrum, Solus, Sonum, and Aperto 1–5. Factory sounds carry a lock, so you always know what is built in. Play them, load them to a pad, or duplicate one to another slot and edit the copy.",
 			},
 			{
 				title: 'Bounce real EP-1320 stems',
-				body: 'Export multi-track audio stems of a Scene or Song straight off the EP-1320. All 48 pads come out isolated from the real samples and pad data — not AI separation — with fader automation included. Individual stems, group mixdowns, a stereo mixdown, and the MIDI, all ready for your DAW.',
+				body: 'Export multi-track audio stems of a Scene straight off the EP-1320. All 48 pads come out isolated from the real samples and pad data — not AI separation — with fader automation included. Individual stems, group mixdowns, a stereo mixdown, and the MIDI, all ready for your DAW. Or turn on Automatic Capture to record the mix, each group, and every pad in real time, effects included.',
 			},
 			{
 				title: 'See and edit a whole EP-1320 Scene',
-				body: 'Every sequenced note across every bank in a Scene or Song on one timeline, with the fader automation lanes underneath and the playhead following as it plays. Edit notes, step sequence a pad, draw automation, and arrange the Song, then commit it to the EP-1320.',
+				body: 'Every sequenced note across every bank in a Scene on one timeline, with the fader automation lanes underneath and the playhead following as it plays. Edit notes, step sequence a pad, and draw automation, then commit it to the EP-1320.',
 			},
 			{
 				title: 'Play the EP-1320 from a keyboard',
@@ -211,11 +211,11 @@ export const devices: readonly Device[] = [
 			},
 			{
 				title: 'See a whole EP-1320 bank at once',
-				body: 'Every pad in the group as a grid of waveforms and names. Toggle mute, pitch up, pitch down, and reverse on individual pads without leaving the view.',
+				body: 'Every pad in the group as a grid of waveforms and names. Move, copy, and chop pads, or change settings on several at once, without leaving the view.',
 			},
 			{
 				title: 'A Library for everything you save',
-				body: 'Snapshot a single EP-1320 bank to recall later, back up the current project, or back up the entire system. Everything is named, dated, and restorable in one tap, filed alongside your bounces. Preview a backup before restoring it, extract a project from a system backup, and iCloud keeps it all in sync across your Apple devices.',
+				body: 'Snapshot a single EP-1320 bank to recall later, back up the current project, or back up the entire system. Everything is named, dated, and restorable in one tap, filed alongside your bounces. Preview a backup before restoring it, extract a project from a system backup, and iCloud keeps it all in sync across your Apple devices. Choose whether a backup includes the factory samples.',
 			},
 			{
 				title: 'A real sample editor',
@@ -225,15 +225,27 @@ export const devices: readonly Device[] = [
 				title: 'Stems',
 				body: 'Split any sample into isolated drums, bass, vocals, guitar, and instruments, then remix the levels or mute a track entirely.',
 			},
+			{
+				title: "What's different on the EP-1320",
+				body: "The hardware sets a few limits. It plays its factory multi-samples but doesn't support user-created ones, and it has no Song mode. Playback stops when you edit pads or Scenes, so Performance mode isn't offered. Its pads also need a MIDI channel and note before Best Friend can see you press them, which you can set in bulk from the pad grid.",
+			},
 		],
 		faq: [
 			{
 				q: 'Does Best Friend work with the Teenage Engineering EP-1320 Medieval?',
-				a: 'Yes. The EP-1320 Medieval is fully supported, including multi-sample building, the pad editor, whole-bank view, performance effects, stem splitting, and backups. Best Friend also ships an EP-1320 theme in both light and dark mode.',
+				a: 'Yes. Best Friend works with the EP-1320 Medieval, including Scene editing, the pad editor, whole-bank view, sample editing, stem splitting, bouncing, and backups, with an EP-1320 theme in both light and dark mode. User-created multi-samples, Song mode, and Performance mode are not available on the EP-1320.',
 			},
 			{
 				q: 'Can I build multi-samples on the EP-1320?',
-				a: 'Yes. Best Friend can build and edit multi-samples on the EP-1320. Layer several samples together, set the length, crop and loop each layer, preview the result, then save it as a single waveform. Individual layers stay editable afterwards.',
+				a: "No. The EP-1320 plays its factory multi-samples, but Teenage Engineering has confirmed it doesn't support user-created ones, so Best Friend can't create, edit, or duplicate multi-samples on it. Building them is supported on the EP-40.",
+			},
+			{
+				q: 'Why does my EP-1320 stop playing when I edit in Best Friend?',
+				a: "The EP-1320's firmware stops playback whenever a pad, setting, or Scene is changed from Best Friend. The EP-133 and EP-40 don't do this. It only interrupts playback, and there is no risk to your EP-1320.",
+			},
+			{
+				q: "Why doesn't Best Friend react when I press pads on my EP-1320?",
+				a: "EP-1320 pads don't send MIDI notes by default. On the pad grid, select a group's pads, set a MIDI channel, and assign the Teenage Engineering note template, then repeat for each group. Tapping pads in the app works without any setup.",
 			},
 			{
 				q: 'What cable do I need to connect an EP-1320 to an iPhone or Android phone?',
@@ -242,11 +254,11 @@ export const devices: readonly Device[] = [
 			{ q: 'Can I back up my EP-1320 Medieval?', a: backupAnswer('EP-1320 Medieval') },
 			{
 				q: 'Can I export audio stems from my EP-1320 Medieval?',
-				a: bounceAnswer('EP-1320 Medieval'),
+				a: bounceAnswer('EP-1320 Medieval', 'a Scene'),
 			},
 			{
 				q: 'Can I add my own samples to the EP-1320?',
-				a: 'Yes. Import samples from Files or pull audio straight out of a video, edit them in Best Friend, then send them to any pad. Existing samples can be edited and replaced in place.',
+				a: 'Yes. Import samples from Files or pull audio straight out of a video, edit them in Best Friend, then send them to any pad. Your own samples can be edited and replaced in place. Factory samples are read-only on the hardware, but you can duplicate one to another slot and edit the copy.',
 			},
 			{ q: 'What do I need to run Best Friend?', a: osAnswer('EP-1320 Medieval') },
 		],
@@ -299,7 +311,7 @@ export const faq: readonly FaqItem[] = [
 	},
 	{
 		q: 'Can I export individual stems from my EP?',
-		a: 'Yes. Best Friend bounces multi-track audio stems of a Scene or an entire Song directly off the hardware. Every one of the 48 pads comes out as its own isolated track, with fader automation included. You can also export group mixdowns, a stereo mixdown, and the MIDI data from a Scene or Song, then bring everything into your DAW.',
+		a: 'Yes. Best Friend bounces multi-track audio stems of a Scene or an entire Song directly off the hardware. Every one of the 48 pads comes out as its own isolated track, with fader automation included. You can also export group mixdowns, a stereo mixdown, and the MIDI data from a Scene or Song, then bring everything into your DAW. To capture effects and Supertones, Automatic Capture plays the hardware and records the mix, each group, and every pad for you.',
 	},
 	{
 		q: 'Does Best Friend use AI to separate stems?',
@@ -307,7 +319,7 @@ export const faq: readonly FaqItem[] = [
 	},
 	{
 		q: 'Can I see and edit my Scenes and Songs in Best Friend?',
-		a: 'Yes. Best Friend shows every sequenced note across every bank in a Scene or Song on one timeline, along with the fader automation lanes for each bank, and the playhead follows automatically as it plays. You can also edit it: add, move, lengthen, and erase notes, step sequence a pad with accents and ratchets, draw fader automation, and reorder the Song. Edits are staged and written to the EP when you tap Commit.',
+		a: 'Yes. Best Friend shows every sequenced note across every bank in a Scene or Song on one timeline, along with the fader automation lanes for each bank, and the playhead follows automatically as it plays. You can also edit it: add, move, lengthen, and erase notes, step sequence a pad with accents and ratchets, draw fader automation, and reorder the Song. Edits are staged and written to the EP when you tap Commit. The EP-1320 has no Song mode, so it shows Scenes only.',
 	},
 	{
 		q: 'Can I use an electronic drum kit with my EP?',
@@ -327,7 +339,7 @@ export const faq: readonly FaqItem[] = [
 	},
 	{
 		q: 'Can I build multi-samples?',
-		a: 'Yes, on the EP-40 and EP-1320. Combine samples into one playable instrument, set the length, crop and loop each layer, preview it, then save it as a single waveform. You can also convert any sample, recording, or video into a multi-sample, auto-split into notes.',
+		a: "Yes, on the EP-40. Combine samples into one playable instrument, set the length, crop and loop each layer, preview it, then save it as a single waveform. You can also convert any sample, recording, or video into a multi-sample, auto-split into notes. The EP-133 and EP-1320 don't support user-created multi-samples.",
 	},
 	{
 		q: 'Can I import samples from a video?',

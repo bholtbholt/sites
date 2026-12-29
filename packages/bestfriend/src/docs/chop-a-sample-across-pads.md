@@ -5,7 +5,7 @@ section: Pads
 order: 5
 question: How do I chop a sample across pads on the EP-133?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+updated: 2026-12-28
 ---
 
 Chop Mode slices one sample across the pads of a group — a drum break into hits, a phrase into
@@ -24,6 +24,8 @@ one by lowering the stepper or dragging its pin down. Drag a pin's handle left o
 Set the **Play Mode**, **mute group**, **Time Mode**, and **MIDI channel** before you commit.
 They apply to every chopped pad. See
 [edit pad settings](/docs/edit-pad-settings).
+
+On the EP-1320, [set up the hardware pads](/docs/set-up-the-ep-1320) first, or tap in the app.
 
 ## Lazy chopping
 

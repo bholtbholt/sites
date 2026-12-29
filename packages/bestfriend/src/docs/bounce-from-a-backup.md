@@ -5,7 +5,7 @@ section: Backups & bouncing
 order: 7
 question: Can I bounce stems from an EP-133 backup without the device?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-10-19
+updated: 2026-12-28
 ---
 
 Best Friend rebuilds a scene or song from the project data and the samples, which means a
@@ -23,7 +23,9 @@ Then walk the wizard through to a finished bounce. It opens on that backup's own
 scenes, its pad names, first scene selected — or the song, when you start from a Scenes page whose
 chain holds one. **Change** picks any other scene the backup holds, or the whole **Song**.
 
-No device reads happen at any point — the samples come out of the backup file.
+No device reads happen at any point — the samples come out of the backup file. For an EP-1320, make
+the backup with **Factory Samples** set to **Used** or **All**, so the factory samples its pads use
+are in it.
 
 ## It does not have to be the project you are on
 

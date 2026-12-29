@@ -16,11 +16,39 @@ export type Review = {
 
 export const reviews: readonly Review[] = [
 	{
+		title: 'New besties',
+		date: '2026-11-22',
+		rating: 5,
+		author: 'LoST x NuKix',
+		body: 'So excited to have a new best friend! I just bought it because of your super comprehensive YouTube video. Thank you for making it a one time payment and not a subscription. If you need funds to keep making money for app development down the road just make new features to sell. Like please make it able to take stems from the new CDJ thing that came out.',
+	},
+	{
 		title: 'BUY IT',
 		date: '2026-09-22',
 		author: 'DeForrest. G',
 		body: 'Change your koii into an almost limitless idea machine!!! And production tool that can hold its weight against any mpc or Roland sp.',
 		rating: 5,
+	},
+	{
+		title: 'rlly good !!',
+		date: '2026-10-07',
+		rating: 5,
+		author: 'WOLFGIRRL',
+		body: 'incredibly polished app with super quick connection from device to phone',
+	},
+	{
+		title: 'So good, loving it so far',
+		date: '2026-09-24',
+		rating: 5,
+		author: 'Jeoqw1',
+		body: 'Keep up the awesome work on this! Loving the app so far. Would be really cool if there’s a way to get the keyboard to be multi touch so can play chords, but I know you can still play them with the chord buttons.. so much fun to be had!',
+	},
+	{
+		title: 'Solution for a lotta limitations',
+		date: '2026-11-29',
+		rating: 5,
+		author: 'Johnny A. Syd',
+		body: 'Stem export is what sold it for me but other utilities like eq are also very appreciated!',
 	},
 	{
 		title: 'Finally!',
@@ -41,13 +69,6 @@ export const reviews: readonly Review[] = [
 		body: "If you like your K.O.II, you will love this App!! It helps to unlock the full potential of the machine and gives you creative control of it's features. The App is so well made and the constant upgrades make it a big bang for the buck!! It doesn't track you data, but will elevate your workflow and creativity working with the K.O.II!! Get it - you'll never regret it!! :)",
 		author: 'Patpuls',
 		date: '2026-09-16',
-		rating: 5,
-	},
-	{
-		title: 'So good, loving it so far',
-		date: '2026-09-24',
-		author: 'Jeoqw1',
-		body: 'Keep up the awesome work on this! Loving the app so far. Would be really cool if there’s a way to get the keyboard to be multi touch so can play chords, but I know you can still play them with the chord buttons.. so much fun to be had!',
 		rating: 5,
 	},
 	{

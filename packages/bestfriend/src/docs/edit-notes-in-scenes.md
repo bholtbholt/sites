@@ -5,7 +5,7 @@ section: Scenes & performance
 order: 2
 question: Can I edit EP-133 patterns on my phone?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+updated: 2026-12-28
 ---
 
 The [Scenes timeline](/docs/see-scenes-and-songs) is also an editor. Add, move, lengthen, and
@@ -40,7 +40,7 @@ The tabs at the top of the bottom panel choose what you edit:
 | Fader | Fader automation — see [draw fader automation](/docs/draw-fader-automation)         |
 | Pitch | The active pad's pitch, as a classic piano roll                                     |
 | Step  | The active pad's pattern, as steps — see [the step sequencer](/docs/step-sequencer) |
-| Song  | The Song List — see [arrange the song](/docs/arrange-the-song)                      |
+| Song  | The Song List — see [arrange the song](/docs/arrange-the-song). Not on the EP-1320  |
 
 Pitch and Step follow the pad selected on the hardware. Press another pad to change.
 

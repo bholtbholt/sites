@@ -5,7 +5,7 @@ section: Backups & bouncing
 order: 2
 question: How do I save a kit from my EP-133 and load it back later?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-10-19
+updated: 2026-12-28
 ---
 
 A **Bank Snapshot** captures one group — its twelve pads, their samples, and their settings — saved
@@ -31,7 +31,8 @@ It loads onto any bank, on any device. Samples already on the device are reused 
 twice, and missing ones upload to free slots. If it was not the group you meant, **Undo** restores
 the group's pads.
 
-On a device without Supertones, Supertone pads are left empty.
+On a device without Supertones, Supertone pads are left empty. Multi-sample pads are left empty on
+the EP-133 and EP-1320, unless that sample is already on the device.
 
 ## Edit a snapshot
 
@@ -91,5 +92,5 @@ samples and the group's settings.
 ## Related
 
 - [Back up and restore your EP](/docs/back-up-and-restore)
-- [Build a multi-sample on the EP-1320 and EP-40](/docs/build-multi-samples)
+- [Build a multi-sample on the EP-40](/docs/build-multi-samples)
 - [Search and organise your Library](/docs/library-search-and-organise)

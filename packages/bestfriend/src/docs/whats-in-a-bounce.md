@@ -5,7 +5,7 @@ section: Backups & bouncing
 order: 6
 question: What files does Best Friend export when it bounces an EP-133 scene?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+updated: 2026-12-28
 ---
 
 A bounce is a single `.zip`. This is what you find when you open it, and what each part is for.
@@ -85,6 +85,9 @@ waveform to rename the whole bounce.
 Takes from [real-time capture](/docs/bounce-stems-to-your-daw) are prefixed with the type you gave
 them — `MIX`, `A`–`D`, `FX`, or `SU` — so a DAW import reads `B_Drums`. A take recorded without MIDI
 clock is filed under `Takes/Unsynced/`.
+
+A file can ring out past the end of the music. Tap the scissors on the bounce's page to end every
+file with the music, and tap again to bring the tails back.
 
 ## What gets skipped
 

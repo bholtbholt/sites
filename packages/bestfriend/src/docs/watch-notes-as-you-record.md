@@ -5,7 +5,7 @@ section: Scenes & performance
 order: 8
 question: Can I see what I'm recording on the EP-133 while I play?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+updated: 2026-12-28
 ---
 
 The [Scenes timeline](/docs/see-scenes-and-songs) is not a snapshot. Play a pad with the
@@ -14,6 +14,9 @@ Friend has heard it but has not yet confirmed the EP kept it.
 
 This needs [MIDI clock out](/docs/midi-clock-and-system-codes), since the position comes from
 the hardware's own clock.
+
+On the EP-1320, dashed notes only appear for pads with a MIDI channel and note. See
+[set up the hardware pads](/docs/set-up-the-ep-1320).
 
 ## Dashed, then solid — or gone
 

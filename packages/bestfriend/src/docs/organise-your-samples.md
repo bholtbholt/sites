@@ -5,7 +5,7 @@ section: Samples
 order: 8
 question: How do I delete or rearrange samples on my EP-133?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-10-19
+updated: 2026-12-28
 ---
 
 The **Samples** tab shows every filled slot on your EP, with each sample's name and size. It is
@@ -23,6 +23,16 @@ hardware, and every destructive action has an **Undo**.
 
 You can search for any sample name.
 
+On the EP-1320, the banks follow its own groups: Perx, Phrasi, Instrum, Solus, Sonum, and
+Aperto 1–5.
+
+## Factory samples
+
+The EP-1320's built-in sounds show a lock next to their name. The hardware won't let them change, so
+they can't be edited, renamed, moved, or deleted, and tapping one plays it. You can still load them
+to a pad, share them, and duplicate them to another slot to make an editable copy. Factory
+multi-samples can't be duplicated.
+
 ## One sample at a time
 
 Long-press a sample:
@@ -35,7 +45,7 @@ Long-press a sample:
 - **Rename** changes the name, up to 16 characters.
 - **Share** sends it to Files, AirDrop, or another app.
 - **Delete** removes it from the hardware. On Apple devices you can also swipe a row left and choose Delete.
-- **Convert to multi-sample** turns it into a multi-sample. EP-40 and EP-1320 only. See
+- **Convert to multi-sample** turns it into a multi-sample. EP-40 only. See
   [build a multi-sample](/docs/build-multi-samples).
 
 ## Select mode

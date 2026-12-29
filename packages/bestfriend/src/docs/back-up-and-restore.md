@@ -5,7 +5,7 @@ section: Backups & bouncing
 order: 1
 question: How do I back up my EP-133 K.O. II?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+updated: 2026-12-28
 ---
 
 Best Friend backs your EP up at three different sizes, depending on how much you want to put
@@ -40,6 +40,24 @@ much larger file.
 The backup lands in the Library with a "Backup saved to Library." banner. A backup in progress can
 be stopped partway; nothing is saved.
 
+While you edit the notes, tap a tag such as YYYY or PROJECT to type its value for you. To change how
+backups are named when you share them, set a backup name format in
+[App Settings](/docs/app-settings).
+
+### EP-1320 factory samples
+
+With an EP-1320 connected, **Factory Samples** chooses which built-in samples to save:
+
+- **All** saves the full set. System backups only.
+- **Used** saves the ones assigned to pads.
+- **None** leaves them out.
+
+Previews and bounces from a backup need the factory samples its pads use, so choose **Used** or
+**All** to hear them.
+
+To copy factory samples to another EP, make a System backup with **All**, connect the other EP, then
+send the samples to it, as below.
+
 ## Browse a backup
 
 Tap a backup to open it — no restore, and no device needed.
@@ -57,6 +75,8 @@ Tap **Restore** in the top right of an open backup, or long-press a backup and t
 
 - **System** erases everything on the device and replaces it with the backup.
 - **Project** asks which project to restore to, 1 to 9, then replaces that project.
+
+EP-1320 factory samples are read-only, so a restore leaves them as they are.
 
 Backups from different EP models are incompatible as a whole: they still open and browse, but
 Restore is greyed out. Individual pieces inside — samples, a group, a pattern as MIDI — can still

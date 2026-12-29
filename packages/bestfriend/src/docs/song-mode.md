@@ -4,8 +4,8 @@ summary: Song mode draws every chained scene in one continuous timeline, with co
 section: Scenes & performance
 order: 6
 question: How do I see the whole Song on my EP-133?
-devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+devices: [ep-133, ep-40]
+updated: 2026-12-28
 ---
 
 A Song on the EP is a chain of scenes. On the hardware you see one position at a time. Song
@@ -15,6 +15,8 @@ it.
 Choose **Song** from the menu in the top left of the
 [Scenes timeline](/docs/see-scenes-and-songs). On the hardware, hold <kbd>MAIN</kbd> +
 <kbd>PLAY</kbd> to play the chain.
+
+The EP-1320 has no Song mode, so Song isn't shown there.
 
 ## What you get
 

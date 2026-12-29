@@ -5,7 +5,7 @@ section: Getting started
 order: 6
 question: Why isn't Best Friend working with my EP-133?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+updated: 2026-12-28
 ---
 
 If the EP does not appear at all, start with
@@ -39,6 +39,17 @@ can crash the EP, so Best Friend holds them until it finishes.
 Changing a pad setting while a Supertone is sounding can crash the EP. This is a firmware bug. Let
 the note stop before you change its settings, and if the EP crashes, turn it off and on again. See
 [Supertone settings on the EP-40](/docs/supertone-pads-on-the-ep-40).
+
+## Playback stops on the EP-1320
+
+The EP-1320 stops playing when Best Friend writes to it. This is a firmware limitation, with no risk
+to your EP-1320. Stop playback before making changes. See
+[what works differently on the EP-1320](/docs/set-up-the-ep-1320).
+
+## Hardware pads do nothing on the EP-1320
+
+The pads need a MIDI channel and note before Best Friend can see them being pressed. See
+[set up the hardware pads](/docs/set-up-the-ep-1320).
 
 ## Following the playhead doesn't work
 
@@ -83,11 +94,22 @@ shot and Legato pads play one note at a time. See [edit pad settings](/docs/edit
 The arpeggiator needs MIDI clock from the hardware. See
 [MIDI Clock Out](/docs/midi-clock-and-system-codes).
 
+## Automatic Capture doesn't start
+
+The hardware only starts from the app with
+[MIDI Clock In](/docs/midi-clock-and-system-codes) (code 101).
+
+## Pads are silent after a capture
+
+The capture was interrupted, so some pads are still muted. Reconnect the hardware and tap
+**Restore**. See
+[capture every track automatically](/docs/bounce-stems-to-your-daw).
+
 ## Previews are silent
 
 Sample editor previews, bounce previews, and Bank Snapshot pad previews play through the EP, and
 need [USB Input Monitoring](/docs/midi-clock-and-system-codes) (code 511). Without it, switch the EP
-to SAMPLE to hear them.
+to SAMPLE to hear them. The EP-1320 has no code 511.
 
 ## A backup won't restore
 
