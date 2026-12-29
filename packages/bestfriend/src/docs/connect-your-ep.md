@@ -5,7 +5,7 @@ section: Getting started
 order: 1
 question: How do I connect my EP-133 K.O. II to my iPhone?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-10-19
+updated: 2026-12-28
 ---
 
 Best Friend connects to your Teenage Engineering EP over a **wired USB-C data connection**.
@@ -34,6 +34,9 @@ tick **Always** so it does not ask again.
 
 Once connected, Best Friend loads the project currently on the hardware — every pad, every
 bank, and the Scene and Song data behind them.
+
+On an EP-1320, [set up the hardware pads](/docs/set-up-the-ep-1320) next, so Best Friend can see you
+press them.
 
 ## On a Lightning iPhone or iPad
 

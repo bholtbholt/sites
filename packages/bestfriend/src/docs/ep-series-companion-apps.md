@@ -5,10 +5,10 @@ section: The EP-Series
 order: 1
 question: What apps work with the Teenage Engineering EP-133 K.O. II?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-09-17
+updated: 2026-12-28
 ---
 
-This page is a survey, not a scoreboard and **accurate as of September 2026.** These are all actively developed apps so features change.
+This page is a survey, not a scoreboard and **accurate as of December 2026.** These are all actively developed apps so features change.
 Check each app's store listing for its current state.
 
 ## Best Friend
@@ -17,7 +17,7 @@ A companion app for all three EP-Series samplers — EP-133 K.O. II, EP-40 Riddi
 Medieval — on iPhone, iPad, Mac, and Android. It connects over USB-C and covers the pad
 editor, a Scene and Song timeline with fader automation, multi-track stem bouncing off the
 hardware, a MIDI keyboard with chords and an arpeggiator, a full sample editor with effects,
-stem splitting, multi-sample building on the EP-40 and EP-1320, and a Library of Bank
+stem splitting, multi-sample building on the EP-40, and a Library of Bank
 Snapshots, backups, and bounces synced by iCloud on Apple devices. One-time purchase per
 store.
 
@@ -52,7 +52,7 @@ Designed to speed up music production workflows, this app features offline 12-pa
 
 ## At a glance
 
-**A blank cell means unverified as of Nov 2026, not unsupported.** Check each app's own
+**A blank cell means unverified as of Dec 2026, not unsupported.** Check each app's own
 listing for its current state.
 
 |                          | Best Friend | Official EP Sample Tool | Cornerman | EP-PatchStudio | PunchKit |
@@ -79,6 +79,7 @@ listing for its current state.
 | Batch processing         | Yes         |                         |           | Yes            |          |
 | In-app recording         | Yes         |                         |           | Yes            | Yes      |
 | MIDI-synced recording    | Yes         |                         |           |                |          |
+| Automatic track capture  | Yes         |                         |           |                |          |
 | Video importing          | Yes         |                         |           |                |          |
 | Multi-sample creating    | Yes         |                         |           | Yes            |          |
 | Multi-sample editing     | Yes         |                         |           | Yes            |          |
@@ -107,7 +108,7 @@ listing for its current state.
 | MIDI Chord Generator     | Yes         |                         |           |                |          |
 | Arpeggiator              | Yes         |                         |           |                |          |
 | iCloud sync              | Yes         |                         |           |                |          |
-| Price                    | $9.99       | Free                    | $14.99    | Free, $29.99*  | $14.99   |
+| Price                    | $17.99      | Free                    | $14.99    | Free, $29.99*  | $14.99   |
 
 ## Related
 

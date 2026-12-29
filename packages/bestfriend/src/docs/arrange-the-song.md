@@ -4,8 +4,8 @@ summary: Reorder, duplicate, swap, and add scenes in the Song List from your pho
 section: Scenes & performance
 order: 5
 question: How do I arrange a Song on the EP-133?
-devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+devices: [ep-133, ep-40]
+updated: 2026-12-28
 ---
 
 A Song on the EP is a chain of scenes, and building one on the hardware means stepping through
@@ -14,6 +14,8 @@ lists the whole chain, one row per position.
 
 Edits are staged like any other Scenes edit, then written when you tap **Commit**. See
 [edit notes in your Scenes](/docs/edit-notes-in-scenes).
+
+The EP-1320 has no Song mode, so the Song tab isn't shown there.
 
 ## Edit the chain
 

@@ -1,16 +1,16 @@
 ---
-title: Build a multi-sample on the EP-1320 and EP-40
+title: Build a multi-sample on the EP-40
 summary: Map up to eight pitches onto one pad, with a sustaining loop per note, then come back and edit a single note without rebuilding the rest.
 section: Samples
 order: 6
-question: How do I build a multi-sample on the EP-1320?
-devices: [ep-40, ep-1320]
-updated: 2026-11-21
+question: How do I build a multi-sample on the EP-40?
+devices: [ep-40]
+updated: 2026-12-28
 ---
 
 A multi-sample combines several pitches into a single waveform on one pad, so playing it in KEYS
 keeps the character of each note instead of stretching one recording across the keyboard. Best
-Friend builds and edits them on the **EP-1320 Medieval** and the **EP-40 Riddim**.
+Friend builds and edits them on the **EP-40 Riddim**.
 
 A multi-sample holds up to **8 notes**, each with its own root note and an optional loop that
 sustains for as long as you hold the key.
@@ -111,13 +111,13 @@ A multi-sample does not support stem-splitting.
 
 ## Device support
 
-Multi-samples are available on the **EP-1320 Medieval** and the **EP-40 Riddim**. The
-**EP-133 K.O. II** does not support them. Everything else in Best Friend works on the EP-133 exactly
-as it does on the others.
+User-created multi-samples are supported on the **EP-40 Riddim** only. The **EP-1320 Medieval** plays
+its factory multi-samples, but Teenage Engineering has confirmed it doesn't support user-created
+ones. The **EP-133 K.O. II** doesn't support them either.
 
 ## Related
 
 - [Record or import a sample](/docs/record-or-import-a-sample)
 - [Crop, normalize, repitch, and add effects to a sample](/docs/sample-editor-and-effects)
-- [Best Friend for the EP-1320 Medieval](/ep-1320)
 - [Best Friend for the EP-40 Riddim](/ep-40)
+- [What works differently on the EP-1320](/docs/set-up-the-ep-1320)

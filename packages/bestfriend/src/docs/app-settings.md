@@ -1,11 +1,11 @@
 ---
 title: Best Friend's App Settings
-summary: Theme, Library sort order, Large Scenes Grid, keep screen awake, the sample cache, audio inputs, the default import folder, walkthroughs, and resetting preferences.
+summary: Theme, Library sort order, Large Scenes Grid, keep screen awake, the sample cache, audio inputs, the default import folder, backup names, walkthroughs, and resetting preferences.
 section: Getting started
 order: 5
 question: Where are the settings in Best Friend?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+updated: 2026-12-28
 ---
 
 App Settings holds the app-wide options that mostly work in the background.
@@ -76,6 +76,27 @@ File imports take a bulk selection, and iOS does not let apps remember the folde
 picker opens in its own default every time. Set a starting folder here if that gets in your way.
 Apple devices only.
 
+## Backup name format
+
+Choose how your [backups](/docs/back-up-and-restore) are named when you share them. The default
+matches the official EP Sample Tool.
+
+1. Tap the field, then tap a tag to add it.
+2. Type any text you like between the tags.
+3. Check the example below the field.
+
+To remove a tag, tap it and press delete.
+
+| Tag               | What it adds                                                   |
+| ----------------- | -------------------------------------------------------------- |
+| YYYY, MM, MMM, DD | The date of the backup. MM is the month's number, MMM its name |
+| EP                | The model of your hardware                                     |
+| PROJECT           | The project number. System backups leave it out                |
+| NAME              | The backup's note                                              |
+| SERIAL            | Your hardware's serial number                                  |
+
+Tap **Use EP Sample Tool format** to go back to the default.
+
 ## Replay the walkthroughs
 
 Tap **Replay onboarding tutorial** to see every walkthrough again. Each one shows the next time you
@@ -83,8 +104,8 @@ open its screen. Your other preferences stay as they are.
 
 ## Reset preferences
 
-Reset theme, sort order, import path, and the onboarding walkthroughs to their install defaults. Your
-Library, samples, and cache are kept.
+Reset theme, sort order, import path, backup name format, and the onboarding walkthroughs to their
+install defaults. Your Library, samples, and cache are kept.
 
 ## Related
 

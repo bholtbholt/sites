@@ -5,7 +5,7 @@ section: Pads
 order: 1
 question: How do I see all the samples on my EP-133 pads?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+updated: 2026-12-28
 ---
 
 The EP shows you one pad's name at a time, three characters wide. Best Friend shows you the
@@ -52,7 +52,11 @@ The toolbar switches the grid into one mode at a time:
 - **Chop Mode** slices one sample across pads — see
   [chop a sample across pads](/docs/chop-a-sample-across-pads).
 - **Performance mode** latches mute, pitch, and reverse effects per pad — see
-  [mute, pitch, and reverse per pad](/docs/performance-effects-and-mute).
+  [mute, pitch, and reverse per pad](/docs/performance-effects-and-mute). Not available on the
+  EP-1320, because its playback stops whenever a pad is changed.
+
+On the EP-1320, [set up the hardware pads](/docs/set-up-the-ep-1320) before pressing them in Select,
+Copy, or Chop Mode, or tap in the app.
 
 ## Change several pads at once
 

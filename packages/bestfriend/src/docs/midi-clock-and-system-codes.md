@@ -1,11 +1,11 @@
 ---
 title: Turn on MIDI clock so the playhead and arpeggiator work
-summary: System Code 102 sends the EP's MIDI clock, 511 lets you hear previews, and 120 sets channel 10 — the hardware settings Best Friend relies on.
+summary: System Code 102 sends the EP's MIDI clock, 101 lets Best Friend start and stop the EP, 511 lets you hear previews, and 120 sets channel 10 — the hardware settings Best Friend relies on.
 section: Getting started
 order: 4
 question: How do I turn on MIDI clock out on the EP-133 K.O. II?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-10-19
+updated: 2026-12-28
 ---
 
 Most of Best Friend works the moment you plug in. A few things do not, because they depend on
@@ -30,13 +30,21 @@ at the tempo, so these are silent until it is on:
 - Playing an imported [MIDI pattern](/docs/import-midi-patterns) at the device tempo.
 - Lining up [real-time capture](/docs/bounce-stems-to-your-daw) takes with the song.
 
-Best Friend picks it up within about a second — no reconnect, no relaunch. Switch it off with
-**100** instead of 102. Use code **101** for MIDI in.
+Best Friend picks it up within about a second — no reconnect, no relaunch.
 
 |                 | Clock off                                                   | Clock on                                                   |
 | --------------- | ----------------------------------------------------------- | ---------------------------------------------------------- |
 | Scenes timeline | Notes, lanes, and Song mode all work; no playhead, no timer | Playhead follows the transport, timer counts `MM:SS`       |
 | Arpeggiator     | A held key sounds its root, but no phrase                   | Steps land on the EP's own 16ths, and follow tempo changes |
+
+## MIDI Clock In: code 101
+
+<kbd>SHIFT</kbd> + <kbd>SYSTEM</kbd> → <kbd>101</kbd> → <kbd>ENTER</kbd>
+
+Lets Best Friend start and stop the hardware, for
+[Automatic Capture](/docs/bounce-stems-to-your-daw).
+
+Codes 101 and 102 replace each other, so enter **102** again when you're done capturing.
 
 ## USB Input Monitoring: code 511
 
@@ -49,6 +57,8 @@ Routes USB audio back to the EP. Best Friend uses it for:
 - Bank Snapshot pad previews.
 
 Without it, you must switch to SAMPLE on the hardware to hear playback.
+
+The EP-1320 has no code 511: USB audio can't be routed back to it.
 
 ## MIDI Channel 10: code 120
 

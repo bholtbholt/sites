@@ -5,7 +5,7 @@ section: Pads
 order: 2
 question: How do I edit pad settings on my EP-133?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+updated: 2026-12-28
 ---
 
 On the hardware, pad parameters live behind menus and read out through a three-character
@@ -77,6 +77,9 @@ This is not the same as the Mute in [performance mode](/docs/performance-effects
 
 Sets the channel the pad responds to, 1–16, or Off. Give a pad its own channel to play it from the
 [chord keyboard](/docs/midi-keyboard-and-chords).
+
+EP-1320 pads need a MIDI channel and note before Best Friend can see them being pressed. Set both at
+once from the pad grid — see [set up the EP-1320](/docs/set-up-the-ep-1320).
 
 ## It stays in step with the hardware
 

@@ -5,7 +5,7 @@ section: Pads
 order: 6
 question: What are the Supertone settings on the Teenage Engineering EP-40?
 devices: [ep-40]
-updated: 2026-10-19
+updated: 2026-12-28
 ---
 
 The EP-40 Riddim has **Supertone** pads: synthesised voices rather than samples. On the
@@ -33,7 +33,8 @@ unavailable, as it is on the hardware.
 - **Swapping pads** works normally in both directions. The Supertone keeps its engine index.
 - **Bouncing** offline skips Supertone pads — they are synthesised on the device, so there is no
   audio for Best Friend to rebuild. Skipped pads are named on the result screen and in the
-  bounce's `Notes.txt`. Use [real-time capture](/docs/bounce-stems-to-your-daw) to record them.
+  bounce's `Notes.txt`. Use [real-time capture](/docs/bounce-stems-to-your-daw) to record them, with
+  **Automatic Capture** on to get each one as its own file.
 - **Performance effects** skip Supertone pads.
 - **Bank Snapshots** keep Supertone pads, but loading one onto a device without Supertones leaves
   those pads empty.

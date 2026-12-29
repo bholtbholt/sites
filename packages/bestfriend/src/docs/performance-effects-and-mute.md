@@ -4,8 +4,8 @@ summary: Per-pad performance effects and mutes, toggled with the whole bank stil
 section: Pads
 order: 3
 question: How do I mute or reverse a single pad on the EP-133?
-devices: [ep-133, ep-40, ep-1320]
-updated: 2026-10-19
+devices: [ep-133, ep-40]
+updated: 2026-12-28
 ---
 
 Best Friend puts five performance effects on every pad, switchable while the rest of the
@@ -19,6 +19,9 @@ bank stays in view. Each one is a **latch**: the effect applies for as long as i
 
 The grid stays on screen, so you can see which pads are affected rather than tracking it in
 your head.
+
+Performance mode isn't available on the EP-1320, because its playback stops whenever a pad is
+changed.
 
 ## Entering and exiting performance mode
 

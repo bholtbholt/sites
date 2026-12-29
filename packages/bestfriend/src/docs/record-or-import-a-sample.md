@@ -5,7 +5,7 @@ section: Samples
 order: 0
 question: How do I put my own samples on the EP-133?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+updated: 2026-12-28
 ---
 
 Every sample comes into Best Friend the same way: pick a source, edit it, upload it. Nothing reaches
@@ -54,8 +54,8 @@ folder every time, set the default import path in [App Settings](/docs/app-setti
 
 ## Make a multi-sample
 
-On the EP-40 and EP-1320, turn on **Convert to multi-sample** before choosing files or recording.
-See [build a multi-sample](/docs/build-multi-samples).
+On the EP-40, turn on **Convert to multi-sample** before choosing files or recording. See
+[build a multi-sample](/docs/build-multi-samples).
 
 ## Related
 

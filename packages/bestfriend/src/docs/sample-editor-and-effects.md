@@ -5,7 +5,7 @@ section: Samples
 order: 2
 question: Can I edit samples for my EP-133 on my phone?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+updated: 2026-12-28
 ---
 
 Best Friend includes a full sample editor, tailored to the hardware's limits. You can fix a sample
@@ -101,8 +101,8 @@ Once you have finished your edits, upload the sample.
 
 ## Multi-samples
 
-A multi-sample opens the **Multi-sample Editor** for its notes. Changes apply when you upload, and
-Split Stems is not available. See [build a multi-sample](/docs/build-multi-samples).
+On the EP-40, a multi-sample opens the **Multi-sample Editor** for its notes. Changes apply when you
+upload, and Split Stems is not available. See [build a multi-sample](/docs/build-multi-samples).
 
 ## Related
 

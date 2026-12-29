@@ -5,7 +5,7 @@ section: Backups & bouncing
 order: 3
 question: Can I listen to an EP-133 backup before restoring it?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+updated: 2026-12-28
 ---
 
 Backups are named and dated, which tells you when you made one and not what is in it. Best Friend
@@ -55,6 +55,8 @@ preview any of the projects inside. See
 - A backup from a **different EP model** than the one you have connected still previews and opens.
   Only restoring it whole is unavailable; its samples, groups, and patterns can still be taken out.
 - A backup imported from Teenage Engineering's official EP Sample Tool previews like any other.
+- An EP-1320 backup made with **Factory Samples** set to **None** can't play the factory samples its
+  pads use. Choose **Used** or **All** when you [make the backup](/docs/back-up-and-restore).
 - Deleting a backup while its preview is playing silences it.
 
 A preview is built the same way a bounce is, so it is a fair representation of the project —

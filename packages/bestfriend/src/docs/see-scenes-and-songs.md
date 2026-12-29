@@ -5,7 +5,7 @@ section: Scenes & performance
 order: 1
 question: Can I see my EP-133 Scenes on a screen?
 devices: [ep-133, ep-40, ep-1320]
-updated: 2026-11-21
+updated: 2026-12-28
 ---
 
 The EP's display can hint at what you programmed. It cannot show it to you. Best Friend puts
@@ -24,7 +24,8 @@ the whole arrangement on a timeline — and lets you edit it there. See
 The current scene loads when you open the tab. Tap the menu in the top left to switch:
 
 - **Song** plays through the scene chain — see [song mode](/docs/song-mode). Start the song chain on
-  the hardware by holding <kbd>MAIN</kbd> + <kbd>PLAY</kbd>.
+  the hardware by holding <kbd>MAIN</kbd> + <kbd>PLAY</kbd>. Not on the EP-1320, which has no Song
+  mode.
 - **Scene** shows one scene.
 - **Group A–D** stacks one group's patterns, one after the other, in number order. Each block is
   labelled with its pattern, length, and the scenes that play it — `A.01 • 2 Bars • S01, S03` — or
@@ -50,6 +51,9 @@ instead.
 
 The panel shows the active pad, the tempo, time signature, and length. Drag the tempo up or down
 to change it.
+
+If the tempo doesn't drag, the project hasn't saved one yet. Change it on the hardware, then pull
+down on the piano roll to re-sync.
 
 The tabs at the top of the panel switch editing modes: **Notes**, **Fader**, **Pitch**, **Step**,
 and **Song** — see [edit notes in your Scenes](/docs/edit-notes-in-scenes),

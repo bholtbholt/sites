@@ -53,8 +53,9 @@
 		separation involved.
 	</p>
 	<p>
-		Or capture real time performances, Supertone tracks, or punch-in effects. Every take is
-		MIDI-synced, so it lines up the moment it lands in a DAW.
+		Or capture in real time to keep performances, Supertone tracks, and punch-in effects. Turn on
+		Automatic Capture and Best Friend plays the hardware for you, recording the mix, each group, and
+		every pad as its own take, lined up and ready for a DAW.
 	</p>
 </FeatureBand>
 
@@ -131,8 +132,8 @@
 		customizable MIDI templates. Or chop samples across pads in lazy, equal, and transient modes.
 	</p>
 	<p>
-		Apply momentary performance effects to individual pads while you play — mute, pitch up, pitch
-		down, reverse.
+		On the EP-133 and EP-40, apply momentary performance effects to individual pads while you play —
+		mute, pitch up, pitch down, reverse.
 	</p>
 </FeatureBand>
 
@@ -150,8 +151,8 @@
 		and saturation, Octaver, Small Stone phaser, Juno chorus, tremolo, delay, and reverb.
 	</p>
 	<p>
-		On the EP-40 and EP-1320, layer several samples into one multi-sample — crop and loop each
-		layer, preview it, then save the lot as a single waveform.
+		On the EP-40, layer several samples into one multi-sample — crop and loop each layer, preview
+		it, then save the lot as a single waveform.
 	</p>
 </FeatureBand>
 
